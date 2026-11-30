@@ -34,15 +34,15 @@
 
 <div align="center">
 
-<img height="180" alt="Aryan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&title_color=7F77DD&icon_color=7F77DD&text_color=8b8b8b&hide_border=true" />
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&title_color=7F77DD&text_color=8b8b8b&hide_border=true" />
+<img height="180" alt="Aryan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=OverclockedAryan&show_icons=true&theme=transparent&title_color=7F77DD&icon_color=7F77DD&text_color=8b8b8b&hide_border=true&count_private=true" />
+<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OverclockedAryan&layout=compact&theme=transparent&title_color=7F77DD&text_color=8b8b8b&hide_border=true" />
 
 <br />
 
-<img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&ring=7F77DD&fire=7F77DD&currStreakLabel=7F77DD&hide_border=true" />
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=OverclockedAryan&theme=transparent&ring=7F77DD&fire=7F77DD&currStreakLabel=7F77DD&hide_border=true" />
 
 <br />
 
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&color=8b8b8b&line=7F77DD&point=7F77DD&area=true&hide_border=true&bg_color=00000000" />
+<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=OverclockedAryan&color=8b8b8b&line=7F77DD&point=7F77DD&area=true&hide_border=true&bg_color=00000000" />
 
 </div>
