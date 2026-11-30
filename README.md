@@ -12,13 +12,13 @@
 
 ## 🕹️ PLAYER SELECT
 
-- Your Friendly neighborhood Engineer
+- Just A Duck on the WEB 🦆
 - Software developer expanding into **electronics and embedded systems**
 - Currently pursuing Computer Science and Engineering
 
 <p align="center">· · · · · · · · ᗧ · · · · · · · · 👻</p>
 
-## 🍒 INVENTORY
+##  INVENTORY
 
 <div align="center">
 
