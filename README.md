@@ -12,13 +12,13 @@
 
 ## 🕹️ PLAYER SELECT
 
-- Just A Duck on the WEB 🦆
+- Your Friendly neighborhood Engineer
 - Software developer expanding into **electronics and embedded systems**
 - Currently pursuing Computer Science and Engineering
 
 <p align="center">· · · · · · · · ᗧ · · · · · · · · 👻</p>
 
-##  INVENTORY
+## 🍒 INVENTORY
 
 <div align="center">
 
@@ -69,6 +69,26 @@
 <img src="https://img.shields.io/badge/INKY-00FFFF?style=flat-square&labelColor=00FFFF" />
 <img src="https://img.shields.io/badge/CLYDE-FFB852?style=flat-square&labelColor=FFB852" />
 
-**GAME OVER? NEVER. PRESS START TO CONTINUE.** ᗧ
+</div>
+
+<p align="center">· · · · · · · · ᗧ · · · · · · · · 👻</p>
+
+## 📟 CONTINUE? CONTACT PLAYER 1
+
+<div align="center">
+
+<a href="mailto:patelaryan19407@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-patelaryan19407%40gmail.com-FFD800?style=for-the-badge&logo=gmail&logoColor=black&labelColor=000000" />
+</a>
+<a href="https://www.linkedin.com/in/overclockedaryan/">
+  <img src="https://img.shields.io/badge/LINKEDIN-overclockedaryan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" />
+</a>
+<a href="https://github.com/OverclockedAryan">
+  <img src="https://img.shields.io/badge/GITHUB-OverclockedAryan-2121DE?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" />
+</a>
+
+<br /><br />
+
+**CONTINUE? 9... 8... 7... SEND A MESSAGE TO KEEP PLAYING.** ᗧ
 
 </div>
