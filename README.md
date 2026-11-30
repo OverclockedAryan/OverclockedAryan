@@ -41,8 +41,11 @@
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=OverclockedAryan&theme=transparent&ring=7F77DD&fire=7F77DD&currStreakLabel=7F77DD&hide_border=true" />
 
-<br />
+<br /><br />
 
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=OverclockedAryan&color=8b8b8b&line=7F77DD&point=7F77DD&area=true&hide_border=true&bg_color=00000000" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OverclockedAryan/OverclockedAryan/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/OverclockedAryan/OverclockedAryan/output/github-snake.svg" />
+</picture>
 
 </div>
